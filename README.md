@@ -1,4 +1,4 @@
-# 📊 Sales Data Analysis Project
+#  Sales Data Analysis Project
 
 ## Overview
 
@@ -38,7 +38,7 @@ sales-analysis-project/
 
 ---
 
-## 📊 Dashboard Overview
+##  Dashboard Overview
 
 The Power BI dashboard includes:
 
